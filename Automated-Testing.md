@@ -1,0 +1,1 @@
+There is a goal to integrate automated testing of assignments into the notebook infrastructure.  
