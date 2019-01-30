@@ -25,3 +25,4 @@ Potential Autograding Tools
 - [Travis-CI](https://travis-ci.org)
 - [NB-Grader](https://github.com/jupyter/nbgrader)
 - [OKPY](https://github.com/okpy/ok)
+- [R](https://github.com/rpi-techfundamentals/hm-05-starter) R based auto grading.  
