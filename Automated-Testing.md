@@ -26,3 +26,4 @@ Potential Autograding Tools
 - [NB-Grader](https://github.com/jupyter/nbgrader)
 - [OKPY](https://github.com/okpy/ok)
 - [R](https://github.com/rpi-techfundamentals/hm-05-starter) R based auto grading.  
+- [NB to Gradescope](https://github.com/DS-100/nb-to-gradescope)
